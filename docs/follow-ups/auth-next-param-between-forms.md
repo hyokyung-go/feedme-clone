@@ -1,0 +1,1 @@
+- 로그인↔회원가입 화면 사이 링크가 `next` 쿼리를 넘기지 않아, `/settings`에서 로그인으로 보내진 사용자가 회원가입으로 가면 가입 후 `/`로 이동한다. (`features/auth/components/login-form.tsx`, `sign-up-form.tsx`)
